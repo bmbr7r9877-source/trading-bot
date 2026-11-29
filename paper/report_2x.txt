@@ -1,10 +1,10 @@
-🔴 Bot 12,299$ (+23.0%)  gun -0.2%
+🔴 Bot 12,272$ (+22.7%)  gun -0.4%
 
-📊 PAPER TRADING — 2026-11-29 16:01 UTC
-Bakiye: 12,298.99$   (baslangic 10.000$, toplam +23.0%)
-Son 24s: -0.22%   son 7g: +1.22%
+📊 PAPER TRADING — 2026-11-29 20:01 UTC
+Bakiye: 12,271.71$   (baslangic 10.000$, toplam +22.7%)
+Son 24s: -0.45%   son 7g: +1.18%
 
 Acik pozisyonlar:
-  ETHUSDT SHORT  giris 2,126.82 → 1,659.98  (+1430.91$)
+  ETHUSDT SHORT  giris 2,126.82 → 1,668.88  (+1403.63$)
 
 Son 24s'te kapanan islem yok.
