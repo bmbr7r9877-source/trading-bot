@@ -1,8 +1,8 @@
-🔴 Bot 12,728$ (+27.3%)  gun -1.9%
+🔴 Bot 12,728$ (+27.3%)  gun -2.2%
 
-📊 PAPER TRADING — 2026-12-19 00:01 UTC
+📊 PAPER TRADING — 2026-12-19 04:01 UTC
 Bakiye: 12,728.39$   (baslangic 10.000$, toplam +27.3%)
-Son 24s: -1.94%   son 7g: -1.66%
+Son 24s: -2.15%   son 7g: -1.48%
 
 Acik pozisyon yok (nakit bekliyor).
 
