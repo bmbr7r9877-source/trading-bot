@@ -1,17 +1,7 @@
 {
   "started_at": "2026-06-10T09:43:50.011232+00:00",
-  "cash": 11425.753431808816,
-  "positions": {
-    "ETHUSDT": {
-      "side": 1,
-      "qty": 1.6011992915150732,
-      "entry_price": 1610.653051,
-      "stop_price": 1539.2955785582178,
-      "trail_mult": 0.0,
-      "entry_time": "2026-12-25T12:01:28.297442+00:00",
-      "strategy": "momentum_breakout"
-    }
-  },
+  "cash": 11292.783729762084,
+  "positions": {},
   "trades": [
     {
       "symbol": "ETHUSDT",
@@ -240,6 +230,18 @@
       "exit_price": 1516.244737,
       "pnl": 900.79,
       "reason": "signal"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "strategy": "momentum_breakout",
+      "side": 1,
+      "qty": 1.6011992915150732,
+      "entry_time": "2026-12-25T12:01:28.297442+00:00",
+      "entry_price": 1610.653051,
+      "exit_time": "2026-12-28T08:01:21.365379+00:00",
+      "exit_price": 1530.750637,
+      "pnl": -132.97,
+      "reason": "stop"
     }
   ],
   "history": [
@@ -18094,12 +18096,21 @@
         "ETHUSDT": 1564.82,
         "SOLUSDT": 59.38
       }
+    },
+    {
+      "ts": "2026-12-28T08:01:22.368706+00:00",
+      "equity": 11292.78,
+      "prices": {
+        "BTCUSDT": 48008.42,
+        "ETHUSDT": 1531.21,
+        "SOLUSDT": 58.5
+      }
     }
   ],
   "last_bar": {
-    "BTCUSDT": "2026-12-27T16:00:00+00:00",
-    "ETHUSDT": "2026-12-28T00:00:00+00:00",
-    "SOLUSDT": "2026-12-28T00:00:00+00:00"
+    "BTCUSDT": "2026-12-28T00:00:00+00:00",
+    "ETHUSDT": "2026-12-28T04:00:00+00:00",
+    "SOLUSDT": "2026-12-28T04:00:00+00:00"
   },
   "day": "2026-12-28",
   "day_start_equity": 11375.02255299458,
